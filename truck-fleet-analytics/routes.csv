@@ -1,0 +1,5 @@
+route_id,origin,destination,distance_km
+R1,Gqeberha,Johannesburg,1050
+R2,Gqeberha,Cape Town,750
+R3,Johannesburg,Durban,570
+R4,Gqeberha,East London,290
