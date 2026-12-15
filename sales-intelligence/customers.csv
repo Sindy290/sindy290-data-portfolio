@@ -1,0 +1,1001 @@
+customer_id,region
+1,Eastern Cape
+2,Gauteng
+3,Western Cape
+4,KwaZulu-Natal
+5,Eastern Cape
+6,Gauteng
+7,Western Cape
+8,KwaZulu-Natal
+9,Eastern Cape
+10,Gauteng
+11,Western Cape
+12,KwaZulu-Natal
+13,Eastern Cape
+14,Gauteng
+15,Western Cape
+16,KwaZulu-Natal
+17,Eastern Cape
+18,Gauteng
+19,Western Cape
+20,KwaZulu-Natal
+21,Eastern Cape
+22,Gauteng
+23,Western Cape
+24,KwaZulu-Natal
+25,Eastern Cape
+26,Gauteng
+27,Western Cape
+28,KwaZulu-Natal
+29,Eastern Cape
+30,Gauteng
+31,Western Cape
+32,KwaZulu-Natal
+33,Eastern Cape
+34,Gauteng
+35,Western Cape
+36,KwaZulu-Natal
+37,Eastern Cape
+38,Gauteng
+39,Western Cape
+40,KwaZulu-Natal
+41,Eastern Cape
+42,Gauteng
+43,Western Cape
+44,KwaZulu-Natal
+45,Eastern Cape
+46,Gauteng
+47,Western Cape
+48,KwaZulu-Natal
+49,Eastern Cape
+50,Gauteng
+51,Western Cape
+52,KwaZulu-Natal
+53,Eastern Cape
+54,Gauteng
+55,Western Cape
+56,KwaZulu-Natal
+57,Eastern Cape
+58,Gauteng
+59,Western Cape
+60,KwaZulu-Natal
+61,Eastern Cape
+62,Gauteng
+63,Western Cape
+64,KwaZulu-Natal
+65,Eastern Cape
+66,Gauteng
+67,Western Cape
+68,KwaZulu-Natal
+69,Eastern Cape
+70,Gauteng
+71,Western Cape
+72,KwaZulu-Natal
+73,Eastern Cape
+74,Gauteng
+75,Western Cape
+76,KwaZulu-Natal
+77,Eastern Cape
+78,Gauteng
+79,Western Cape
+80,KwaZulu-Natal
+81,Eastern Cape
+82,Gauteng
+83,Western Cape
+84,KwaZulu-Natal
+85,Eastern Cape
+86,Gauteng
+87,Western Cape
+88,KwaZulu-Natal
+89,Eastern Cape
+90,Gauteng
+91,Western Cape
+92,KwaZulu-Natal
+93,Eastern Cape
+94,Gauteng
+95,Western Cape
+96,KwaZulu-Natal
+97,Eastern Cape
+98,Gauteng
+99,Western Cape
+100,KwaZulu-Natal
+101,Eastern Cape
+102,Gauteng
+103,Western Cape
+104,KwaZulu-Natal
+105,Eastern Cape
+106,Gauteng
+107,Western Cape
+108,KwaZulu-Natal
+109,Eastern Cape
+110,Gauteng
+111,Western Cape
+112,KwaZulu-Natal
+113,Eastern Cape
+114,Gauteng
+115,Western Cape
+116,KwaZulu-Natal
+117,Eastern Cape
+118,Gauteng
+119,Western Cape
+120,KwaZulu-Natal
+121,Eastern Cape
+122,Gauteng
+123,Western Cape
+124,KwaZulu-Natal
+125,Eastern Cape
+126,Gauteng
+127,Western Cape
+128,KwaZulu-Natal
+129,Eastern Cape
+130,Gauteng
+131,Western Cape
+132,KwaZulu-Natal
+133,Eastern Cape
+134,Gauteng
+135,Western Cape
+136,KwaZulu-Natal
+137,Eastern Cape
+138,Gauteng
+139,Western Cape
+140,KwaZulu-Natal
+141,Eastern Cape
+142,Gauteng
+143,Western Cape
+144,KwaZulu-Natal
+145,Eastern Cape
+146,Gauteng
+147,Western Cape
+148,KwaZulu-Natal
+149,Eastern Cape
+150,Gauteng
+151,Western Cape
+152,KwaZulu-Natal
+153,Eastern Cape
+154,Gauteng
+155,Western Cape
+156,KwaZulu-Natal
+157,Eastern Cape
+158,Gauteng
+159,Western Cape
+160,KwaZulu-Natal
+161,Eastern Cape
+162,Gauteng
+163,Western Cape
+164,KwaZulu-Natal
+165,Eastern Cape
+166,Gauteng
+167,Western Cape
+168,KwaZulu-Natal
+169,Eastern Cape
+170,Gauteng
+171,Western Cape
+172,KwaZulu-Natal
+173,Eastern Cape
+174,Gauteng
+175,Western Cape
+176,KwaZulu-Natal
+177,Eastern Cape
+178,Gauteng
+179,Western Cape
+180,KwaZulu-Natal
+181,Eastern Cape
+182,Gauteng
+183,Western Cape
+184,KwaZulu-Natal
+185,Eastern Cape
+186,Gauteng
+187,Western Cape
+188,KwaZulu-Natal
+189,Eastern Cape
+190,Gauteng
+191,Western Cape
+192,KwaZulu-Natal
+193,Eastern Cape
+194,Gauteng
+195,Western Cape
+196,KwaZulu-Natal
+197,Eastern Cape
+198,Gauteng
+199,Western Cape
+200,KwaZulu-Natal
+201,Eastern Cape
+202,Gauteng
+203,Western Cape
+204,KwaZulu-Natal
+205,Eastern Cape
+206,Gauteng
+207,Western Cape
+208,KwaZulu-Natal
+209,Eastern Cape
+210,Gauteng
+211,Western Cape
+212,KwaZulu-Natal
+213,Eastern Cape
+214,Gauteng
+215,Western Cape
+216,KwaZulu-Natal
+217,Eastern Cape
+218,Gauteng
+219,Western Cape
+220,KwaZulu-Natal
+221,Eastern Cape
+222,Gauteng
+223,Western Cape
+224,KwaZulu-Natal
+225,Eastern Cape
+226,Gauteng
+227,Western Cape
+228,KwaZulu-Natal
+229,Eastern Cape
+230,Gauteng
+231,Western Cape
+232,KwaZulu-Natal
+233,Eastern Cape
+234,Gauteng
+235,Western Cape
+236,KwaZulu-Natal
+237,Eastern Cape
+238,Gauteng
+239,Western Cape
+240,KwaZulu-Natal
+241,Eastern Cape
+242,Gauteng
+243,Western Cape
+244,KwaZulu-Natal
+245,Eastern Cape
+246,Gauteng
+247,Western Cape
+248,KwaZulu-Natal
+249,Eastern Cape
+250,Gauteng
+251,Western Cape
+252,KwaZulu-Natal
+253,Eastern Cape
+254,Gauteng
+255,Western Cape
+256,KwaZulu-Natal
+257,Eastern Cape
+258,Gauteng
+259,Western Cape
+260,KwaZulu-Natal
+261,Eastern Cape
+262,Gauteng
+263,Western Cape
+264,KwaZulu-Natal
+265,Eastern Cape
+266,Gauteng
+267,Western Cape
+268,KwaZulu-Natal
+269,Eastern Cape
+270,Gauteng
+271,Western Cape
+272,KwaZulu-Natal
+273,Eastern Cape
+274,Gauteng
+275,Western Cape
+276,KwaZulu-Natal
+277,Eastern Cape
+278,Gauteng
+279,Western Cape
+280,KwaZulu-Natal
+281,Eastern Cape
+282,Gauteng
+283,Western Cape
+284,KwaZulu-Natal
+285,Eastern Cape
+286,Gauteng
+287,Western Cape
+288,KwaZulu-Natal
+289,Eastern Cape
+290,Gauteng
+291,Western Cape
+292,KwaZulu-Natal
+293,Eastern Cape
+294,Gauteng
+295,Western Cape
+296,KwaZulu-Natal
+297,Eastern Cape
+298,Gauteng
+299,Western Cape
+300,KwaZulu-Natal
+301,Eastern Cape
+302,Gauteng
+303,Western Cape
+304,KwaZulu-Natal
+305,Eastern Cape
+306,Gauteng
+307,Western Cape
+308,KwaZulu-Natal
+309,Eastern Cape
+310,Gauteng
+311,Western Cape
+312,KwaZulu-Natal
+313,Eastern Cape
+314,Gauteng
+315,Western Cape
+316,KwaZulu-Natal
+317,Eastern Cape
+318,Gauteng
+319,Western Cape
+320,KwaZulu-Natal
+321,Eastern Cape
+322,Gauteng
+323,Western Cape
+324,KwaZulu-Natal
+325,Eastern Cape
+326,Gauteng
+327,Western Cape
+328,KwaZulu-Natal
+329,Eastern Cape
+330,Gauteng
+331,Western Cape
+332,KwaZulu-Natal
+333,Eastern Cape
+334,Gauteng
+335,Western Cape
+336,KwaZulu-Natal
+337,Eastern Cape
+338,Gauteng
+339,Western Cape
+340,KwaZulu-Natal
+341,Eastern Cape
+342,Gauteng
+343,Western Cape
+344,KwaZulu-Natal
+345,Eastern Cape
+346,Gauteng
+347,Western Cape
+348,KwaZulu-Natal
+349,Eastern Cape
+350,Gauteng
+351,Western Cape
+352,KwaZulu-Natal
+353,Eastern Cape
+354,Gauteng
+355,Western Cape
+356,KwaZulu-Natal
+357,Eastern Cape
+358,Gauteng
+359,Western Cape
+360,KwaZulu-Natal
+361,Eastern Cape
+362,Gauteng
+363,Western Cape
+364,KwaZulu-Natal
+365,Eastern Cape
+366,Gauteng
+367,Western Cape
+368,KwaZulu-Natal
+369,Eastern Cape
+370,Gauteng
+371,Western Cape
+372,KwaZulu-Natal
+373,Eastern Cape
+374,Gauteng
+375,Western Cape
+376,KwaZulu-Natal
+377,Eastern Cape
+378,Gauteng
+379,Western Cape
+380,KwaZulu-Natal
+381,Eastern Cape
+382,Gauteng
+383,Western Cape
+384,KwaZulu-Natal
+385,Eastern Cape
+386,Gauteng
+387,Western Cape
+388,KwaZulu-Natal
+389,Eastern Cape
+390,Gauteng
+391,Western Cape
+392,KwaZulu-Natal
+393,Eastern Cape
+394,Gauteng
+395,Western Cape
+396,KwaZulu-Natal
+397,Eastern Cape
+398,Gauteng
+399,Western Cape
+400,KwaZulu-Natal
+401,Eastern Cape
+402,Gauteng
+403,Western Cape
+404,KwaZulu-Natal
+405,Eastern Cape
+406,Gauteng
+407,Western Cape
+408,KwaZulu-Natal
+409,Eastern Cape
+410,Gauteng
+411,Western Cape
+412,KwaZulu-Natal
+413,Eastern Cape
+414,Gauteng
+415,Western Cape
+416,KwaZulu-Natal
+417,Eastern Cape
+418,Gauteng
+419,Western Cape
+420,KwaZulu-Natal
+421,Eastern Cape
+422,Gauteng
+423,Western Cape
+424,KwaZulu-Natal
+425,Eastern Cape
+426,Gauteng
+427,Western Cape
+428,KwaZulu-Natal
+429,Eastern Cape
+430,Gauteng
+431,Western Cape
+432,KwaZulu-Natal
+433,Eastern Cape
+434,Gauteng
+435,Western Cape
+436,KwaZulu-Natal
+437,Eastern Cape
+438,Gauteng
+439,Western Cape
+440,KwaZulu-Natal
+441,Eastern Cape
+442,Gauteng
+443,Western Cape
+444,KwaZulu-Natal
+445,Eastern Cape
+446,Gauteng
+447,Western Cape
+448,KwaZulu-Natal
+449,Eastern Cape
+450,Gauteng
+451,Western Cape
+452,KwaZulu-Natal
+453,Eastern Cape
+454,Gauteng
+455,Western Cape
+456,KwaZulu-Natal
+457,Eastern Cape
+458,Gauteng
+459,Western Cape
+460,KwaZulu-Natal
+461,Eastern Cape
+462,Gauteng
+463,Western Cape
+464,KwaZulu-Natal
+465,Eastern Cape
+466,Gauteng
+467,Western Cape
+468,KwaZulu-Natal
+469,Eastern Cape
+470,Gauteng
+471,Western Cape
+472,KwaZulu-Natal
+473,Eastern Cape
+474,Gauteng
+475,Western Cape
+476,KwaZulu-Natal
+477,Eastern Cape
+478,Gauteng
+479,Western Cape
+480,KwaZulu-Natal
+481,Eastern Cape
+482,Gauteng
+483,Western Cape
+484,KwaZulu-Natal
+485,Eastern Cape
+486,Gauteng
+487,Western Cape
+488,KwaZulu-Natal
+489,Eastern Cape
+490,Gauteng
+491,Western Cape
+492,KwaZulu-Natal
+493,Eastern Cape
+494,Gauteng
+495,Western Cape
+496,KwaZulu-Natal
+497,Eastern Cape
+498,Gauteng
+499,Western Cape
+500,KwaZulu-Natal
+501,Eastern Cape
+502,Gauteng
+503,Western Cape
+504,KwaZulu-Natal
+505,Eastern Cape
+506,Gauteng
+507,Western Cape
+508,KwaZulu-Natal
+509,Eastern Cape
+510,Gauteng
+511,Western Cape
+512,KwaZulu-Natal
+513,Eastern Cape
+514,Gauteng
+515,Western Cape
+516,KwaZulu-Natal
+517,Eastern Cape
+518,Gauteng
+519,Western Cape
+520,KwaZulu-Natal
+521,Eastern Cape
+522,Gauteng
+523,Western Cape
+524,KwaZulu-Natal
+525,Eastern Cape
+526,Gauteng
+527,Western Cape
+528,KwaZulu-Natal
+529,Eastern Cape
+530,Gauteng
+531,Western Cape
+532,KwaZulu-Natal
+533,Eastern Cape
+534,Gauteng
+535,Western Cape
+536,KwaZulu-Natal
+537,Eastern Cape
+538,Gauteng
+539,Western Cape
+540,KwaZulu-Natal
+541,Eastern Cape
+542,Gauteng
+543,Western Cape
+544,KwaZulu-Natal
+545,Eastern Cape
+546,Gauteng
+547,Western Cape
+548,KwaZulu-Natal
+549,Eastern Cape
+550,Gauteng
+551,Western Cape
+552,KwaZulu-Natal
+553,Eastern Cape
+554,Gauteng
+555,Western Cape
+556,KwaZulu-Natal
+557,Eastern Cape
+558,Gauteng
+559,Western Cape
+560,KwaZulu-Natal
+561,Eastern Cape
+562,Gauteng
+563,Western Cape
+564,KwaZulu-Natal
+565,Eastern Cape
+566,Gauteng
+567,Western Cape
+568,KwaZulu-Natal
+569,Eastern Cape
+570,Gauteng
+571,Western Cape
+572,KwaZulu-Natal
+573,Eastern Cape
+574,Gauteng
+575,Western Cape
+576,KwaZulu-Natal
+577,Eastern Cape
+578,Gauteng
+579,Western Cape
+580,KwaZulu-Natal
+581,Eastern Cape
+582,Gauteng
+583,Western Cape
+584,KwaZulu-Natal
+585,Eastern Cape
+586,Gauteng
+587,Western Cape
+588,KwaZulu-Natal
+589,Eastern Cape
+590,Gauteng
+591,Western Cape
+592,KwaZulu-Natal
+593,Eastern Cape
+594,Gauteng
+595,Western Cape
+596,KwaZulu-Natal
+597,Eastern Cape
+598,Gauteng
+599,Western Cape
+600,KwaZulu-Natal
+601,Eastern Cape
+602,Gauteng
+603,Western Cape
+604,KwaZulu-Natal
+605,Eastern Cape
+606,Gauteng
+607,Western Cape
+608,KwaZulu-Natal
+609,Eastern Cape
+610,Gauteng
+611,Western Cape
+612,KwaZulu-Natal
+613,Eastern Cape
+614,Gauteng
+615,Western Cape
+616,KwaZulu-Natal
+617,Eastern Cape
+618,Gauteng
+619,Western Cape
+620,KwaZulu-Natal
+621,Eastern Cape
+622,Gauteng
+623,Western Cape
+624,KwaZulu-Natal
+625,Eastern Cape
+626,Gauteng
+627,Western Cape
+628,KwaZulu-Natal
+629,Eastern Cape
+630,Gauteng
+631,Western Cape
+632,KwaZulu-Natal
+633,Eastern Cape
+634,Gauteng
+635,Western Cape
+636,KwaZulu-Natal
+637,Eastern Cape
+638,Gauteng
+639,Western Cape
+640,KwaZulu-Natal
+641,Eastern Cape
+642,Gauteng
+643,Western Cape
+644,KwaZulu-Natal
+645,Eastern Cape
+646,Gauteng
+647,Western Cape
+648,KwaZulu-Natal
+649,Eastern Cape
+650,Gauteng
+651,Western Cape
+652,KwaZulu-Natal
+653,Eastern Cape
+654,Gauteng
+655,Western Cape
+656,KwaZulu-Natal
+657,Eastern Cape
+658,Gauteng
+659,Western Cape
+660,KwaZulu-Natal
+661,Eastern Cape
+662,Gauteng
+663,Western Cape
+664,KwaZulu-Natal
+665,Eastern Cape
+666,Gauteng
+667,Western Cape
+668,KwaZulu-Natal
+669,Eastern Cape
+670,Gauteng
+671,Western Cape
+672,KwaZulu-Natal
+673,Eastern Cape
+674,Gauteng
+675,Western Cape
+676,KwaZulu-Natal
+677,Eastern Cape
+678,Gauteng
+679,Western Cape
+680,KwaZulu-Natal
+681,Eastern Cape
+682,Gauteng
+683,Western Cape
+684,KwaZulu-Natal
+685,Eastern Cape
+686,Gauteng
+687,Western Cape
+688,KwaZulu-Natal
+689,Eastern Cape
+690,Gauteng
+691,Western Cape
+692,KwaZulu-Natal
+693,Eastern Cape
+694,Gauteng
+695,Western Cape
+696,KwaZulu-Natal
+697,Eastern Cape
+698,Gauteng
+699,Western Cape
+700,KwaZulu-Natal
+701,Eastern Cape
+702,Gauteng
+703,Western Cape
+704,KwaZulu-Natal
+705,Eastern Cape
+706,Gauteng
+707,Western Cape
+708,KwaZulu-Natal
+709,Eastern Cape
+710,Gauteng
+711,Western Cape
+712,KwaZulu-Natal
+713,Eastern Cape
+714,Gauteng
+715,Western Cape
+716,KwaZulu-Natal
+717,Eastern Cape
+718,Gauteng
+719,Western Cape
+720,KwaZulu-Natal
+721,Eastern Cape
+722,Gauteng
+723,Western Cape
+724,KwaZulu-Natal
+725,Eastern Cape
+726,Gauteng
+727,Western Cape
+728,KwaZulu-Natal
+729,Eastern Cape
+730,Gauteng
+731,Western Cape
+732,KwaZulu-Natal
+733,Eastern Cape
+734,Gauteng
+735,Western Cape
+736,KwaZulu-Natal
+737,Eastern Cape
+738,Gauteng
+739,Western Cape
+740,KwaZulu-Natal
+741,Eastern Cape
+742,Gauteng
+743,Western Cape
+744,KwaZulu-Natal
+745,Eastern Cape
+746,Gauteng
+747,Western Cape
+748,KwaZulu-Natal
+749,Eastern Cape
+750,Gauteng
+751,Western Cape
+752,KwaZulu-Natal
+753,Eastern Cape
+754,Gauteng
+755,Western Cape
+756,KwaZulu-Natal
+757,Eastern Cape
+758,Gauteng
+759,Western Cape
+760,KwaZulu-Natal
+761,Eastern Cape
+762,Gauteng
+763,Western Cape
+764,KwaZulu-Natal
+765,Eastern Cape
+766,Gauteng
+767,Western Cape
+768,KwaZulu-Natal
+769,Eastern Cape
+770,Gauteng
+771,Western Cape
+772,KwaZulu-Natal
+773,Eastern Cape
+774,Gauteng
+775,Western Cape
+776,KwaZulu-Natal
+777,Eastern Cape
+778,Gauteng
+779,Western Cape
+780,KwaZulu-Natal
+781,Eastern Cape
+782,Gauteng
+783,Western Cape
+784,KwaZulu-Natal
+785,Eastern Cape
+786,Gauteng
+787,Western Cape
+788,KwaZulu-Natal
+789,Eastern Cape
+790,Gauteng
+791,Western Cape
+792,KwaZulu-Natal
+793,Eastern Cape
+794,Gauteng
+795,Western Cape
+796,KwaZulu-Natal
+797,Eastern Cape
+798,Gauteng
+799,Western Cape
+800,KwaZulu-Natal
+801,Eastern Cape
+802,Gauteng
+803,Western Cape
+804,KwaZulu-Natal
+805,Eastern Cape
+806,Gauteng
+807,Western Cape
+808,KwaZulu-Natal
+809,Eastern Cape
+810,Gauteng
+811,Western Cape
+812,KwaZulu-Natal
+813,Eastern Cape
+814,Gauteng
+815,Western Cape
+816,KwaZulu-Natal
+817,Eastern Cape
+818,Gauteng
+819,Western Cape
+820,KwaZulu-Natal
+821,Eastern Cape
+822,Gauteng
+823,Western Cape
+824,KwaZulu-Natal
+825,Eastern Cape
+826,Gauteng
+827,Western Cape
+828,KwaZulu-Natal
+829,Eastern Cape
+830,Gauteng
+831,Western Cape
+832,KwaZulu-Natal
+833,Eastern Cape
+834,Gauteng
+835,Western Cape
+836,KwaZulu-Natal
+837,Eastern Cape
+838,Gauteng
+839,Western Cape
+840,KwaZulu-Natal
+841,Eastern Cape
+842,Gauteng
+843,Western Cape
+844,KwaZulu-Natal
+845,Eastern Cape
+846,Gauteng
+847,Western Cape
+848,KwaZulu-Natal
+849,Eastern Cape
+850,Gauteng
+851,Western Cape
+852,KwaZulu-Natal
+853,Eastern Cape
+854,Gauteng
+855,Western Cape
+856,KwaZulu-Natal
+857,Eastern Cape
+858,Gauteng
+859,Western Cape
+860,KwaZulu-Natal
+861,Eastern Cape
+862,Gauteng
+863,Western Cape
+864,KwaZulu-Natal
+865,Eastern Cape
+866,Gauteng
+867,Western Cape
+868,KwaZulu-Natal
+869,Eastern Cape
+870,Gauteng
+871,Western Cape
+872,KwaZulu-Natal
+873,Eastern Cape
+874,Gauteng
+875,Western Cape
+876,KwaZulu-Natal
+877,Eastern Cape
+878,Gauteng
+879,Western Cape
+880,KwaZulu-Natal
+881,Eastern Cape
+882,Gauteng
+883,Western Cape
+884,KwaZulu-Natal
+885,Eastern Cape
+886,Gauteng
+887,Western Cape
+888,KwaZulu-Natal
+889,Eastern Cape
+890,Gauteng
+891,Western Cape
+892,KwaZulu-Natal
+893,Eastern Cape
+894,Gauteng
+895,Western Cape
+896,KwaZulu-Natal
+897,Eastern Cape
+898,Gauteng
+899,Western Cape
+900,KwaZulu-Natal
+901,Eastern Cape
+902,Gauteng
+903,Western Cape
+904,KwaZulu-Natal
+905,Eastern Cape
+906,Gauteng
+907,Western Cape
+908,KwaZulu-Natal
+909,Eastern Cape
+910,Gauteng
+911,Western Cape
+912,KwaZulu-Natal
+913,Eastern Cape
+914,Gauteng
+915,Western Cape
+916,KwaZulu-Natal
+917,Eastern Cape
+918,Gauteng
+919,Western Cape
+920,KwaZulu-Natal
+921,Eastern Cape
+922,Gauteng
+923,Western Cape
+924,KwaZulu-Natal
+925,Eastern Cape
+926,Gauteng
+927,Western Cape
+928,KwaZulu-Natal
+929,Eastern Cape
+930,Gauteng
+931,Western Cape
+932,KwaZulu-Natal
+933,Eastern Cape
+934,Gauteng
+935,Western Cape
+936,KwaZulu-Natal
+937,Eastern Cape
+938,Gauteng
+939,Western Cape
+940,KwaZulu-Natal
+941,Eastern Cape
+942,Gauteng
+943,Western Cape
+944,KwaZulu-Natal
+945,Eastern Cape
+946,Gauteng
+947,Western Cape
+948,KwaZulu-Natal
+949,Eastern Cape
+950,Gauteng
+951,Western Cape
+952,KwaZulu-Natal
+953,Eastern Cape
+954,Gauteng
+955,Western Cape
+956,KwaZulu-Natal
+957,Eastern Cape
+958,Gauteng
+959,Western Cape
+960,KwaZulu-Natal
+961,Eastern Cape
+962,Gauteng
+963,Western Cape
+964,KwaZulu-Natal
+965,Eastern Cape
+966,Gauteng
+967,Western Cape
+968,KwaZulu-Natal
+969,Eastern Cape
+970,Gauteng
+971,Western Cape
+972,KwaZulu-Natal
+973,Eastern Cape
+974,Gauteng
+975,Western Cape
+976,KwaZulu-Natal
+977,Eastern Cape
+978,Gauteng
+979,Western Cape
+980,KwaZulu-Natal
+981,Eastern Cape
+982,Gauteng
+983,Western Cape
+984,KwaZulu-Natal
+985,Eastern Cape
+986,Gauteng
+987,Western Cape
+988,KwaZulu-Natal
+989,Eastern Cape
+990,Gauteng
+991,Western Cape
+992,KwaZulu-Natal
+993,Eastern Cape
+994,Gauteng
+995,Western Cape
+996,KwaZulu-Natal
+997,Eastern Cape
+998,Gauteng
+999,Western Cape
+1000,KwaZulu-Natal
