@@ -1,0 +1,6 @@
+CREATE TABLE sites(site_id INTEGER PRIMARY KEY,name TEXT,capacity_mw REAL CHECK(capacity_mw>0));
+CREATE TABLE equipment(equipment_id INTEGER PRIMARY KEY,site_id INTEGER NOT NULL REFERENCES sites,capacity_mw REAL CHECK(capacity_mw>0));
+CREATE TABLE weather(date TEXT,site_id INTEGER REFERENCES sites,sun_hours REAL CHECK(sun_hours>0),temp_c REAL,PRIMARY KEY(date,site_id));
+CREATE TABLE generation(date TEXT,equipment_id INTEGER REFERENCES equipment,expected_mwh REAL CHECK(expected_mwh>0),actual_mwh REAL CHECK(actual_mwh BETWEEN 0 AND expected_mwh),downtime_hours REAL CHECK(downtime_hours>=0),PRIMARY KEY(date,equipment_id));
+CREATE TABLE maintenance(event_id INTEGER PRIMARY KEY,date TEXT,equipment_id INTEGER, cost_zar REAL CHECK(cost_zar>=0),FOREIGN KEY(date,equipment_id) REFERENCES generation(date,equipment_id));
+CREATE VIEW energy_metrics AS SELECT g.*,e.site_id,w.sun_hours,w.temp_c,g.actual_mwh*1100 revenue_zar FROM generation g JOIN equipment e USING(equipment_id) JOIN weather w ON w.date=g.date AND w.site_id=e.site_id;
