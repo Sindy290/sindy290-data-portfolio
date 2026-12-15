@@ -1,0 +1,30 @@
+# Ubuntu Ledger Finance
+
+## Business objective
+Loan collections and unpaid instalments. This is a fictional company and an educational case study using original synthetic records, not actual business outcomes.
+
+## Architecture
+CSV sources → Python ETL → SQLite relational database → SQL analysis → static HTML dashboard.
+
+## Data sources
+- [customers.csv](customers.csv)
+- [loans.csv](loans.csv)
+- [repayments.csv](repayments.csv)
+
+## Reproduce locally
+Requires Python 3.12 (standard library only).
+
+```bash
+cd financial-analytics
+python pipeline.py
+```
+
+The pipeline creates `finance.db`. Open it in a SQLite client and execute [analysis.sql](analysis.sql). 
+
+From the repository root, run `python validate_projects.py` to validate all seven projects. Automated checks are configured in GitHub Actions; consult the run results for actual status.
+
+## Dashboard
+[View case study](https://sindy290.github.io/sindy290-data-portfolio/financial-analytics/)
+
+## Limitations
+Synthetic assumptions are not evidence of real-world causality. The dashboard is a static snapshot. Production orchestration, live data feeds and Power BI are not implemented in this version.
