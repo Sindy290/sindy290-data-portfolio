@@ -1,0 +1,4 @@
+CREATE TABLE customers(customer_id INTEGER PRIMARY KEY,credit_score INTEGER CHECK(credit_score BETWEEN 300 AND 850),monthly_income_zar REAL CHECK(monthly_income_zar>0));
+CREATE TABLE loans(loan_id INTEGER PRIMARY KEY,customer_id INTEGER NOT NULL REFERENCES customers,principal_zar REAL CHECK(principal_zar>0),term_months INTEGER,annual_rate REAL,monthly_due_zar REAL);
+CREATE TABLE repayments(loan_id INTEGER NOT NULL REFERENCES loans,month_number INTEGER CHECK(month_number BETWEEN 1 AND 12),due_zar REAL CHECK(due_zar>0),paid_zar REAL CHECK(paid_zar BETWEEN 0 AND due_zar),PRIMARY KEY(loan_id,month_number));
+CREATE VIEW loan_performance AS SELECT l.loan_id,l.customer_id,l.principal_zar,SUM(r.due_zar) due,SUM(r.paid_zar) paid,SUM(r.due_zar-r.paid_zar) arrears,SUM(CASE WHEN r.paid_zar<r.due_zar THEN 1 ELSE 0 END) missed FROM loans l JOIN repayments r USING(loan_id) GROUP BY l.loan_id;
