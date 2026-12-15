@@ -1,0 +1,5 @@
+CREATE TABLE rooms(room_id INTEGER PRIMARY KEY,room_type TEXT,base_rate_zar REAL CHECK(base_rate_zar>0));
+CREATE TABLE guests(guest_id INTEGER PRIMARY KEY,segment TEXT);
+CREATE TABLE inventory(date TEXT,room_id INTEGER REFERENCES rooms,PRIMARY KEY(date,room_id));
+CREATE TABLE bookings(booking_id INTEGER PRIMARY KEY,date TEXT,room_id INTEGER,guest_id INTEGER REFERENCES guests,channel TEXT,status TEXT CHECK(status IN ('Stayed','Cancelled')),rate_zar REAL CHECK(rate_zar>0),rating INTEGER CHECK(rating BETWEEN 1 AND 5),UNIQUE(date,room_id),FOREIGN KEY(date,room_id) REFERENCES inventory(date,room_id));
+CREATE VIEW daily_performance AS SELECT i.date,COUNT(*) available,SUM(CASE WHEN b.status='Stayed' THEN 1 ELSE 0 END) occupied,SUM(CASE WHEN b.status='Stayed' THEN b.rate_zar ELSE 0 END) revenue FROM inventory i LEFT JOIN bookings b USING(date,room_id) GROUP BY i.date;
