@@ -1,0 +1,5 @@
+CREATE TABLE products(product_id INTEGER PRIMARY KEY,category TEXT,unit_cost REAL CHECK(unit_cost>0),unit_price REAL CHECK(unit_price>0));
+CREATE TABLE customers(customer_id INTEGER PRIMARY KEY,region TEXT);
+CREATE TABLE sales(sale_id INTEGER PRIMARY KEY,date TEXT,product_id INTEGER NOT NULL REFERENCES products,customer_id INTEGER NOT NULL REFERENCES customers,channel TEXT,quantity INTEGER CHECK(quantity>0),unit_price REAL CHECK(unit_price>0),discount REAL CHECK(discount BETWEEN 0 AND 1));
+CREATE TABLE targets(region TEXT,month TEXT,target_zar REAL CHECK(target_zar>0),PRIMARY KEY(region,month));
+CREATE VIEW sales_metrics AS SELECT s.*,c.region,p.category,quantity*s.unit_price*(1-discount) revenue,quantity*(s.unit_price*(1-discount)-p.unit_cost) gross_profit FROM sales s JOIN products p USING(product_id) JOIN customers c USING(customer_id);
