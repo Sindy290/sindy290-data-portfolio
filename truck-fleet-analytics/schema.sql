@@ -1,0 +1,8 @@
+CREATE TABLE routes(route_id TEXT PRIMARY KEY,origin TEXT,destination TEXT,distance_km INTEGER CHECK(distance_km>0));
+CREATE TABLE trucks(truck_id INTEGER PRIMARY KEY,model_year INTEGER,capacity_tonnes INTEGER);
+CREATE TABLE drivers(driver_id INTEGER PRIMARY KEY,experience_years INTEGER);
+CREATE TABLE customers(customer_id INTEGER PRIMARY KEY,sector TEXT);
+CREATE TABLE trips(trip_id INTEGER PRIMARY KEY,date TEXT,truck_id INTEGER NOT NULL REFERENCES trucks,driver_id INTEGER NOT NULL REFERENCES drivers,customer_id INTEGER NOT NULL REFERENCES customers,route_id TEXT NOT NULL REFERENCES routes,km INTEGER CHECK(km>0),revenue_zar REAL CHECK(revenue_zar>=0),other_cost_zar REAL CHECK(other_cost_zar>=0),delay_minutes INTEGER CHECK(delay_minutes>=0));
+CREATE TABLE fuel(fuel_id INTEGER PRIMARY KEY,trip_id INTEGER NOT NULL UNIQUE REFERENCES trips,litres REAL CHECK(litres>0),price_per_litre REAL CHECK(price_per_litre>0));
+CREATE TABLE maintenance(maintenance_id INTEGER PRIMARY KEY,trip_id INTEGER NOT NULL REFERENCES trips,cost_zar REAL CHECK(cost_zar>=0));
+CREATE VIEW trip_economics AS SELECT t.*, f.litres, f.litres*f.price_per_litre AS fuel_cost, COALESCE(m.cost,0) AS maintenance_cost, revenue_zar-other_cost_zar-f.litres*f.price_per_litre-COALESCE(m.cost,0) AS contribution FROM trips t JOIN fuel f USING(trip_id) LEFT JOIN (SELECT trip_id,SUM(cost_zar) AS cost FROM maintenance GROUP BY trip_id) m USING(trip_id);
