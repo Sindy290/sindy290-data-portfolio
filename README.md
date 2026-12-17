@@ -1,117 +1,82 @@
-# Sindy Jwili | Junior Data Analyst Portfolio
+# Sindy Jwili | Data Analytics & Data Engineering Portfolio
 
-Welcome to my data analytics portfolio.
+[![Portfolio data quality](https://github.com/Sindy290/sindy290-data-portfolio/actions/workflows/data-quality.yml/badge.svg)](https://github.com/Sindy290/sindy290-data-portfolio/actions/workflows/data-quality.yml)
 
-I am an aspiring Junior Data Analyst transitioning into data analytics, with a background in Chemistry and hands-on experience building analytical projects using Excel, SQL, Python, and data visualization tools.
+**Manufacturing laboratory analyst developing a career in data analytics, business intelligence and data engineering.** I use operational context, data preparation, SQL, Python and reporting to turn evidence into practical decisions.
 
-This portfolio demonstrates my ability to clean and explore data, identify trends, calculate business KPIs, and communicate findings in a clear and practical way.
+**[Explore my live portfolio](https://sindy290.github.io/sindy290-data-portfolio/)** · **[Download my latest CV](./Sindy-Jwili-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sindy-jwili-130b45238)**
 
-## Technical Skills
+> **Portfolio transparency:** The seven featured case studies use original **synthetic datasets** and fictional businesses. Their findings, scenarios and financial estimates are illustrative; they are not results from real client engagements.
 
-- **Excel:** Pivot Tables, Pivot Charts, XLOOKUP, SUMIFS, data cleaning, KPI analysis
-- **SQL:** Data querying, filtering, aggregations, joins, CTEs
-- **Python:** Pandas, data cleaning, exploratory data analysis
-- **Power BI:** Data modelling, DAX, dashboards, data visualization
-- **Data Analysis:** Data validation, trend analysis, KPI reporting, business insights
+## Featured projects
 
----
+| Industry | Business question | Case study |
+| --- | --- | --- |
+| Manufacturing | Where are off-specification batches and material waste concentrated? | [Manufacturing intelligence](./manufacturing-intelligence/) |
+| Truck logistics | Which truck routes balance contribution and reliable delivery? | [Fleet analytics](./truck-fleet-analytics/) |
+| Finance | How do collections and unpaid instalments vary by credit-score band? | [Loan analytics](./financial-analytics/) |
+| Investment | How do portfolios compare on growth, volatility and risk? | [Portfolio analytics](./investment-analytics/) |
+| Hospitality | What drives hotel occupancy, seasonality and room revenue? | [Hotel analytics](./hospitality-analytics/) |
+| Sales | Why is revenue below target, and where should managers focus? | [Sales intelligence](./sales-intelligence/) |
+| Renewable energy | Which sites are below expected solar generation? | [Energy analytics](./energy-analytics/) |
 
-## Portfolio Projects
+Each case study includes an accessible **business narrative**, original CSV datasets, SQL queries, Python pipeline and database files, an interactive chart, scenario analysis and warehouse documentation.
 
-### 1. Coffee Shop Sales Analysis | Excel
+## Technical capabilities
 
-**Tools:** Excel, Pivot Tables, Pivot Charts, Formulas
+- **Analytics:** data preparation, validation, exploration, KPI design, trend analysis, business recommendations
+- **SQL:** SQLite, relational joins, aggregations, CTEs, window functions
+- **Python and data engineering:** CSV ingestion, repeatable pipelines, database integrity checks, dimensional modelling
+- **Reporting:** interactive web visualisations, Excel and Power BI skills
 
-Analyzed 149,116 point-of-sale transactions from a three-location coffee shop dataset to understand sales performance, customer purchasing patterns, product performance, and store trends.
+## Repository layout
 
-**Analysis includes:**
-- Data cleaning and validation
-- Revenue and transaction analysis
-- Store performance comparison
-- Product category analysis
-- Daily and monthly sales trends
-- Key performance indicators (KPIs)
-- Business-focused insights
+```text
+├── index.html                    # GitHub Pages homepage
+├── Sindy-Jwili-CV.pdf            # Current CV
+├── case-study-charts.css         # Shared visualisation styling
+├── case-study-visuals.js         # Industry-specific charts
+├── data-explorer.js              # CSV explorer
+├── validate_projects.py          # Pipeline and warehouse test suite
+├── .github/workflows/            # Automated GitHub Actions checks
+├── manufacturing-intelligence/
+├── truck-fleet-analytics/
+├── financial-analytics/
+├── investment-analytics/
+├── hospitality-analytics/
+├── sales-intelligence/
+├── energy-analytics/
+└── archive/                      # Earlier projects and CV versions
+```
 
-[View Excel Project](./project-1-excel-analysis/)
+## Reproduce the pipeline tests
 
----
+Install **Python 3.12** and clone the repository:
 
-### 2. Coffee Shop Sales Analysis | SQL & Python
+```bash
+git clone https://github.com/Sindy290/sindy290-data-portfolio.git
+cd sindy290-data-portfolio
+python validate_projects.py
+```
 
-**Tools:** SQL, Python, Pandas
+The validator runs each project pipeline and warehouse loader twice and checks expected row counts, SQLite integrity, foreign keys, reporting views and analytical SQL. Results are published under [GitHub Actions — Portfolio data quality](https://github.com/Sindy290/sindy290-data-portfolio/actions/workflows/data-quality.yml).
 
-Extended the Excel analysis by using SQL and Python to explore the same dataset at a deeper level.
+To test one case study:
 
-The project focuses on querying, transforming, and analysing transaction data to answer business questions and validate findings identified during the Excel analysis.
+```bash
+cd manufacturing-intelligence
+python pipeline.py
+python warehouse.py
+```
 
-**Skills demonstrated:**
-- SQL queries and aggregations
-- Joins and CTEs
-- Data cleaning
-- Exploratory data analysis
-- Python and Pandas
-- Business-focused analysis
+Python creates local SQLite database files during pipeline execution. The repository's `.gitignore` prevents newly generated databases and temporary files from being accidentally committed.
 
-[View SQL & Python Project](./project-2-sql-python/)
+## Previous projects
 
----
+My earlier **coffee-shop Excel, SQL/Python, Power BI and written case-study** projects are preserved in the [archive](./archive/). Older CV versions are archived separately. These are previous learning projects and are not part of the seven current synthetic-industry case studies.
 
-### 3. Coffee Shop Sales Dashboard | Power BI
+## Get in touch
 
-**Tools:** Power BI, DAX, Data Visualization
-
-Developed an interactive Power BI dashboard to turn the sales analysis into an easy-to-understand view of business performance.
-
-The dashboard focuses on important KPIs and allows users to explore sales performance across products, locations, and time periods.
-
-**Dashboard focus:**
-- Total revenue
-- Transaction volume
-- Store performance
-- Product performance
-- Sales trends
-- Interactive filtering
-
-[View Power BI Dashboard Project](./project-3-dashboard/)
-
----
-
-### 4. Business Case Study
-
-Using findings from the analysis, I developed a business-focused case study that translates the data into practical insights and recommendations.
-
-The purpose of this project is to demonstrate that data analysis is not only about using technical tools, but also about understanding what the results mean for a business.
-
-[View Business Case Study](./project-4-case-study/)
-
----
-
-## Why I Built These Projects
-
-Rather than creating unrelated projects for each tool, I chose to analyse the same dataset using different analytical approaches.
-
-I started with Excel to understand and validate the data, expanded the analysis using SQL and Python, visualized the findings through a Power BI dashboard, and translated the results into business recommendations.
-
-This approach allowed me to practice the complete analytical process:
-
-**Raw Data → Cleaning → Analysis → Visualization → Insights → Recommendations**
-
----
-
-## What I'm Looking For
-
-I am currently building my career in data analytics and looking for opportunities where I can contribute as a Junior Data Analyst while continuing to develop my technical and analytical skills.
-
-I am particularly interested in roles involving data analysis, reporting, business intelligence, dashboard development, and turning business data into actionable insights.
-
----
-
-## Contact
-
-**LinkedIn:** [Sindy Jwili](https://www.linkedin.com/in/sindy-jwili-130b45238)  
-**Portfolio:** https://sindy290.github.io/sindy290-data-portfolio/
-
----
-
-*Thank you for taking the time to view my portfolio.*
+- [LinkedIn](https://www.linkedin.com/in/sindy-jwili-130b45238)
+- [Email](mailto:Sindyjwili@gmail.com)
+- [Live portfolio](https://sindy290.github.io/sindy290-data-portfolio/)
