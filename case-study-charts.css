@@ -23,3 +23,16 @@
 #decision-analysis figcaption{font-size:12px;color:#bcc8d5;line-height:1.6;margin-top:16px}
 @media(max-width:680px){#decision-analysis .chart-plot{gap:12px}#decision-analysis .chart-track{height:200px}#decision-analysis .chart-plot{background-size:100% 208px}#decision-analysis .visual-chart{padding:15px}#decision-analysis .chart-label{font-size:12px}}
 @media(prefers-reduced-motion:no-preference){#decision-analysis .chart-bar{transition:height .4s ease}}
+
+/* Purpose-specific SVG visualizations (Pareto, scatter, stacked, line, combo, clustered). */
+#decision-analysis .story-viz{max-width:100%;margin:24px 0 32px;padding:clamp(16px,2.5vw,28px);background:#1c1c1f;border:1px solid #424f60;border-radius:16px;color:#e8eef8}
+#decision-analysis .story-viz-title{margin:0 0 6px;color:#f2f7fa;font:700 clamp(18px,2.2vw,23px)/1.3 system-ui,sans-serif}
+#decision-analysis .story-viz-subtitle{margin:0 0 12px;color:#c4cede;font:400 13px/1.55 system-ui,sans-serif}
+#decision-analysis .story-viz-viewport{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+#decision-analysis .story-svg{display:block;width:100%;min-width:620px;max-height:480px}
+#decision-analysis .story-viz-caption{font:400 12px/1.6 system-ui,sans-serif;color:#bccadb;margin-top:15px}
+#decision-analysis .viz-legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;color:#d2deea;font:500 13px/1.4 system-ui,sans-serif}
+#decision-analysis .viz-legend-chip{display:inline-flex;align-items:center;gap:7px}
+#decision-analysis .viz-legend-chip i{display:inline-block;width:12px;height:12px;border-radius:3px}
+#decision-analysis .story-viz-fallback{color:#f2d7a2}
+@media(max-width:660px){#decision-analysis .story-svg{width:620px}#decision-analysis .story-viz{padding:14px}#decision-analysis .story-viz-viewport{border-bottom:1px solid #3a536a}#decision-analysis .story-viz-viewport:after{content:"Swipe to view full chart →";display:block;font-size:12px;color:#b7c9d9;padding:4px 0}}
