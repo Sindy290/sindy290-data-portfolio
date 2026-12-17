@@ -49,7 +49,62 @@ const grouped=(groups)=>{let W=920,H=400,L=75,R=30,U=38,B=82,svg=make(W,H),mx=12
 groups.forEach((d,i)=>{let x=a.L+step*(i+.5);[[d.expected,-bw-4,color],[d.actual,4,accent]].forEach(([v,offset,col])=>{let y=a.y(v);S('rect',{x:x+offset,y,width:bw,height:a.U+a.h-y,rx:4,fill:col},svg)});labelLines(svg,x,H-B+25,d.name);T(svg,x,a.y(d.expected)-12,fmt(d.actual/d.expected*100,1)+'% attained',{'text-anchor':'middle','font-size':12})});
 };
 function set(t,sub,cap){title.textContent=t;subtitle.textContent=sub;note.textContent=cap}
+
+/* Python + SQL is the primary calculation layer; existing client-side charts remain as a fallback. */
+async function renderPythonSqlCharts(){
+  let res;
+  try {res=await fetch('chart-data.json',{cache:'no-cache'});}catch(e){return false;}
+  if(!res.ok)return false;
+  let data;
+  try{data=await res.json();}catch(e){return false;}
+  if(data.project!==kind)return false;
+  switch(kind){
+    case 'manufacturing-intelligence':{
+      set('Production quality — Pareto of off-specification batches',
+      'Exact off-specification batch counts from SQL; amber line: cumulative share.',
+      'Calculated by Python and SQLite from moisture specifications and 1,200 synthetic batches. Off-specification is not automatically rejected material.');
+      const max=Math.ceil(Math.max(...data.items.map(d=>d.v))*1.2/10)*10;
+      bars(data.items,max,n=>fmt(n),0,true);break;
+    }
+    case 'truck-fleet-analytics':
+      set('Route profitability vs delivery reliability',
+      'Each simulated route is a bubble, sized by number of trips.',
+      'SQL calculates on-time delivery and average contribution per trip; fixed overhead, depreciation and tax are excluded.');
+      scatter(data.points);break;
+    case 'financial-analytics':
+      set('Loan instalments — paid vs unpaid by credit-score band',
+      'Stacked amounts: blue is paid; teal / amber is unpaid.',
+      'SQL joins synthetic repayments, loans and customers. Unpaid scheduled instalments are not outstanding principal.');
+      stacked(data.groups);break;
+    case 'investment-analytics':
+      set('Portfolio growth over time',
+      'Python compounds SQLite portfolio daily returns, compared with a synthetic benchmark.',
+      'Assumes daily rebalancing to constant asset weights. Figures exclude transaction costs and tax and are not forecasts.');
+      chartLines(data.series);break;
+    case 'hospitality-analytics':
+      set('Monthly occupancy trend',
+      'SQL calculates occupied room-nights divided by available room-nights.',
+      'Monthly occupancy is calculated from the synthetic booking and room inventory records; cancelled stays are excluded.');
+      chartLines(data.series,{min:0,max:100});break;
+    case 'sales-intelligence':
+      set('Actual monthly sales versus target',
+      'Blue columns: sales revenue; amber line: target.',
+      'SQL calculates monthly sales revenue after discounts and monthly target totals from synthetic records.');
+      combo(data.months,data.actual,data.target);break;
+    case 'energy-analytics':
+      set('Solar generation — actual versus expected',
+      'SQL aggregates simulated annual MWh by solar site.',
+      'Expected versus actual MWh from original synthetic generation and equipment-site records.');
+      grouped(data.groups);break;
+    default: return false;
+  }
+  const old=root.querySelector('figure.visual-chart');
+  if(old)old.replaceWith(box);else root.querySelector('h2')?.after(box);
+  return true;
+}
+
 async function render(){
+if(await renderPythonSqlCharts())return;
 switch(kind){
 case 'manufacturing-intelligence':
  set('Production quality — Pareto of off-specification batches','Bars: approximate off-spec batch counts by line; amber line: cumulative share.','Estimated counts are rounded from previously reported line rates and batch totals (Line 3: 408, Line 1: 399, Line 2: 393). For precise counts, recompute from original grade specifications.');bars([{name:'Line 3',v:78,label:'≈78'},{name:'Line 1',v:40,label:'≈40'},{name:'Line 2',v:31,label:'≈31'}],90,n=>fmt(n),0,true);break;
