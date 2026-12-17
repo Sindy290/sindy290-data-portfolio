@@ -1,0 +1,25 @@
+/* Accessible recruiter-facing charts shared by all seven case studies. */
+#decision-analysis{max-width:1100px;margin:30px auto;padding:clamp(20px,4vw,38px)!important;border:1px solid #34546a!important;border-radius:18px;background:linear-gradient(160deg,#172331,#101b29);color:#edf3f8;box-shadow:0 14px 38px rgba(0,0,0,.18)}
+#decision-analysis>p:first-child{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#89dbc9!important}
+#decision-analysis h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.025em;line-height:1.2;margin:12px 0 14px;color:#f3f7fb}
+#decision-analysis h3{font-size:clamp(19px,2.4vw,23px);color:#a3e1d2;margin-top:30px}
+#decision-analysis p{line-height:1.75}
+#decision-analysis .visual-chart{margin:22px 0 28px;padding:clamp(15px,2.5vw,26px);background:#1d1d1d;border:1px solid #454d5a;border-radius:16px;color:#eff5ff}
+#decision-analysis .chart-kicker{font-size:12px;letter-spacing:.06em;color:#bac7d8;margin:0 0 8px}
+#decision-analysis .chart-title{font-weight:700;font-size:clamp(16px,2vw,20px);margin:0 0 8px}
+#decision-analysis .chart-subtitle{color:#bac7d8;font-size:13px;margin:0 0 20px}
+#decision-analysis .chart-scroller{overflow-x:auto;scrollbar-color:#62839e #242a34;padding-bottom:5px}
+#decision-analysis .chart-plot{display:grid;grid-template-columns:repeat(var(--bars),minmax(92px,1fr));gap:clamp(10px,2vw,26px);min-width:var(--min-chart-width);align-items:end;padding:18px 5px 0;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#424b59 calc(25% - 1px),#424b59 25%);background-size:100% 248px;background-repeat:no-repeat;background-position:left 18px}
+#decision-analysis .chart-column{min-width:0;text-align:center;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end}
+#decision-analysis .chart-value{font-size:clamp(12px,1.4vw,15px);font-weight:700;color:#fff;min-height:37px;display:flex;justify-content:center;align-items:center;white-space:nowrap}
+#decision-analysis .chart-track{height:240px;display:flex;align-items:flex-end;justify-content:center;border-bottom:2px solid #7b8795}
+#decision-analysis .chart-bar{width:clamp(38px,65%,98px);min-height:3px;height:var(--bar-height);background:linear-gradient(180deg,#3276c8,#24518d);border-radius:9px 9px 0 0}
+#decision-analysis .chart-column.is-highlight .chart-bar{background:linear-gradient(180deg,#85e2ce,#3b9f9a)}
+#decision-analysis .chart-label{padding:13px 2px 0;min-height:56px;color:#d2deed;font-size:13px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+#decision-analysis .chart-legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:#b9c8db;font-size:12px;margin-top:12px}
+#decision-analysis .chart-key{display:inline-flex;align-items:center;gap:7px}
+#decision-analysis .chart-swatch{width:11px;height:11px;border-radius:3px;background:#3276c8}
+#decision-analysis .chart-swatch.highlight{background:#75d6c1}
+#decision-analysis figcaption{font-size:12px;color:#bcc8d5;line-height:1.6;margin-top:16px}
+@media(max-width:680px){#decision-analysis .chart-plot{gap:12px}#decision-analysis .chart-track{height:200px}#decision-analysis .chart-plot{background-size:100% 208px}#decision-analysis .visual-chart{padding:15px}#decision-analysis .chart-label{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){#decision-analysis .chart-bar{transition:height .4s ease}}
