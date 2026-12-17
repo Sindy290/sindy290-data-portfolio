@@ -53,6 +53,12 @@ Each case study includes an accessible **business narrative**, original CSV data
 └── archive/                      # Earlier projects and CV versions
 ```
 
+## Python + SQL as the chart calculation layer
+
+The seven case-study charts are now prepared from **SQL queries and Python**, rather than relying on client-side CSV calculations. The site retains lightweight HTML/CSS/JavaScript purely for presentation, which is required by GitHub Pages. The workflow produces per-project `chart-data.json` files after passing data-quality checks, with the previous chart renderer retained as a safe fallback.
+
+**[See the complete data-flow and rebuild instructions](./ANALYTICS_PIPELINE.md)**
+
 ## Reproduce the pipeline tests
 
 Install **Python 3.12** and clone the repository:
