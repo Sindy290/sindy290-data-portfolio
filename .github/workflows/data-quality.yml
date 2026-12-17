@@ -19,6 +19,8 @@ jobs:
         run: python validate_projects.py
       - name: Build seven charts from Python and SQL
         run: python build_chart_data.py
+      - name: Check website chart JavaScript syntax
+        run: node --check case-study-visuals.js
       - name: Validate generated chart files
         run: |
           python - <<'PY'
