@@ -2,6 +2,10 @@
 
 [![Portfolio data quality](https://github.com/Sindy290/sindy290-data-portfolio/actions/workflows/data-quality.yml/badge.svg)](https://github.com/Sindy290/sindy290-data-portfolio/actions/workflows/data-quality.yml)
 
+**Core tools and skills**
+
+![SQL](https://img.shields.io/badge/SQL-Database%20Queries-4479A1?style=for-the-badge&logo=sqlite&logoColor=white) ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-Spreadsheets-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-Reporting-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111) ![Python](https://img.shields.io/badge/Python-Data%20Pipelines-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 **Manufacturing laboratory analyst developing a career in data analytics, business intelligence and data engineering.** I use operational context, data preparation, SQL, Python and reporting to turn evidence into practical decisions.
 
 **[Explore my live portfolio](https://sindy290.github.io/sindy290-data-portfolio/)** · **[Download my latest CV](./Sindy-Jwili-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sindy-jwili-130b45238)**
