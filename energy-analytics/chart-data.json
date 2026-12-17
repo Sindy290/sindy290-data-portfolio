@@ -1,0 +1,21 @@
+{
+  "project": "energy-analytics",
+  "source": "Python and SQL from original synthetic datasets",
+  "groups": [
+    {
+      "name": "Karoo",
+      "expected": 7668.44,
+      "actual": 7087.217
+    },
+    {
+      "name": "Eastern Cape",
+      "expected": 6221.26,
+      "actual": 5773.359
+    },
+    {
+      "name": "Northern Cape",
+      "expected": 10891.855,
+      "actual": 10027.748
+    }
+  ]
+}

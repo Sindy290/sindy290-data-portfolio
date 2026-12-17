@@ -1,0 +1,30 @@
+{
+  "project": "truck-fleet-analytics",
+  "source": "Python and SQL from original synthetic datasets",
+  "points": [
+    {
+      "short": "GQE–JHB",
+      "on": 85.87,
+      "v": 2782.7,
+      "n": 453
+    },
+    {
+      "short": "GQE–CPT",
+      "on": 83.72,
+      "v": 1888.12,
+      "n": 473
+    },
+    {
+      "short": "JHB–DUR",
+      "on": 80.85,
+      "v": 1154.58,
+      "n": 423
+    },
+    {
+      "short": "GQE–EL",
+      "on": 81.15,
+      "v": 428.1,
+      "n": 451
+    }
+  ]
+}

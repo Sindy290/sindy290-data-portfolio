@@ -1,0 +1,59 @@
+{
+  "project": "hospitality-analytics",
+  "source": "Python and SQL from original synthetic datasets",
+  "series": [
+    {
+      "name": "Occupancy",
+      "values": [
+        {
+          "name": "Jan",
+          "v": 78.333333
+        },
+        {
+          "name": "Feb",
+          "v": 59.940476
+        },
+        {
+          "name": "Mar",
+          "v": 61.935484
+        },
+        {
+          "name": "Apr",
+          "v": 78.888889
+        },
+        {
+          "name": "May",
+          "v": 59.892473
+        },
+        {
+          "name": "Jun",
+          "v": 61.555556
+        },
+        {
+          "name": "Jul",
+          "v": 62.741935
+        },
+        {
+          "name": "Aug",
+          "v": 60.053763000000004
+        },
+        {
+          "name": "Sep",
+          "v": 62.388889
+        },
+        {
+          "name": "Oct",
+          "v": 61.397849
+        },
+        {
+          "name": "Nov",
+          "v": 60.222222
+        },
+        {
+          "name": "Dec",
+          "v": 79.677419
+        }
+      ]
+    }
+  ]
+}

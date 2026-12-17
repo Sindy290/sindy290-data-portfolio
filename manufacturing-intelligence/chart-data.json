@@ -1,0 +1,21 @@
+{
+  "project": "manufacturing-intelligence",
+  "source": "Python and SQL from original synthetic datasets",
+  "items": [
+    {
+      "name": "Line 3",
+      "v": 78,
+      "label": "78"
+    },
+    {
+      "name": "Line 1",
+      "v": 40,
+      "label": "40"
+    },
+    {
+      "name": "Line 2",
+      "v": 31,
+      "label": "31"
+    }
+  ]
+}

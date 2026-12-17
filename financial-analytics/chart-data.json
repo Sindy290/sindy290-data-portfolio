@@ -1,0 +1,21 @@
+{
+  "project": "financial-analytics",
+  "source": "Python and SQL from original synthetic datasets",
+  "groups": [
+    {
+      "band": "Lower",
+      "paid": 11210548.93,
+      "unpaid": 2852591.15
+    },
+    {
+      "band": "Middle",
+      "paid": 12963653.94,
+      "unpaid": 1856315.22
+    },
+    {
+      "band": "Higher",
+      "paid": 11067804.95,
+      "unpaid": 662562.97
+    }
+  ]
+}
