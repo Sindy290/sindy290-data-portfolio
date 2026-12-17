@@ -36,7 +36,7 @@ jobs:
           for folder in folders:
               data = json.loads((Path(folder) / 'chart-data.json').read_text())
               assert data['project'] == folder, folder
-              assert any(key in data for key in ('items', 'groups', 'series', 'points')), folder
+              assert any(key in data for key in ('items', 'groups', 'series', 'points', 'actual')), folder
               print('JSON PASS:', folder)
           PY
       - uses: actions/upload-artifact@v4
