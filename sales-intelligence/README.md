@@ -29,3 +29,7 @@ From the repository root, run `python validate_projects.py` to validate all seve
 
 ## Limitations
 Synthetic assumptions are not evidence of real-world causality. The dashboard is a static snapshot. Production orchestration, live data feeds and Power BI are not implemented in this version.
+
+## Power BI and Microsoft Fabric development lab
+
+The [new Power BI lab](power-bi/) extends this existing synthetic retail dataset with a tested model export, DAX measures, relationship design, regional role rules, SQL analytics queries and deployment instructions. The actual Power BI report, Fabric deployment and security/performance testing are pending hands-on validation.
