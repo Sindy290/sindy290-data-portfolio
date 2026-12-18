@@ -1,0 +1,13 @@
+// Run in DAX Query View or Report Builder against the model after creating measures.
+// The query is unfiltered: use Report Builder's query designer to add parameterised
+// month and region filters. Report filters are not security.
+EVALUATE
+SUMMARIZECOLUMNS(
+    dim_region[region],
+    dim_month[month_label],
+    "Revenue", [Revenue],
+    "Gross Profit", [Gross Profit],
+    "Target Revenue", [Target Revenue],
+    "Target Attainment", [Target Attainment %]
+)
+ORDER BY dim_region[region], dim_month[month_label]
