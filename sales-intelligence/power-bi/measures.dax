@@ -1,0 +1,29 @@
+// Create each measure separately in Power BI. Use the six exported table names.
+Revenue = SUM(fact_sales[revenue])
+
+Gross Profit = SUM(fact_sales[gross_profit])
+
+Gross Margin % = DIVIDE([Gross Profit], [Revenue])
+
+Units Sold = SUM(fact_sales[quantity])
+
+Sales Lines = COUNTROWS(fact_sales)
+
+// Targets are at month × region grain; product/channel slices have no assigned target.
+Target Revenue =
+IF(
+    ISCROSSFILTERED(dim_product) || ISCROSSFILTERED(dim_channel),
+    BLANK(),
+    SUM(fact_targets[target_zar])
+)
+
+Target Attainment % = DIVIDE([Revenue], [Target Revenue])
+
+Revenue Variance =
+IF(NOT ISBLANK([Target Revenue]), [Revenue] - [Target Revenue])
+
+Revenue Gap =
+IF(NOT ISBLANK([Target Revenue]), MAX(0,[Target Revenue] - [Revenue]))
+
+// Format value measures as ZAR currency, units and lines as whole numbers,
+// and percent measures as percentages. Do not multiply percentages by 100.
