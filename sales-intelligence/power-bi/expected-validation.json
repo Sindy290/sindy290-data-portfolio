@@ -1,0 +1,35 @@
+{
+  "sales_rows": 6000,
+  "target_rows": 48,
+  "revenue": 14100788.2,
+  "gross_profit": 4858601.2,
+  "gross_margin_pct": 34.4562,
+  "target": 21600000.0,
+  "attainment_pct": 65.2814,
+  "regions": [
+    {
+      "region": "Eastern Cape",
+      "revenue": 3686600.0,
+      "target": 5400000.0,
+      "attainment_pct": 68.2704
+    },
+    {
+      "region": "Gauteng",
+      "revenue": 3489684.03,
+      "target": 5400000.0,
+      "attainment_pct": 64.6238
+    },
+    {
+      "region": "KwaZulu-Natal",
+      "revenue": 3485295.09,
+      "target": 5400000.0,
+      "attainment_pct": 64.5425
+    },
+    {
+      "region": "Western Cape",
+      "revenue": 3439209.08,
+      "target": 5400000.0,
+      "attainment_pct": 63.6891
+    }
+  ]
+}
